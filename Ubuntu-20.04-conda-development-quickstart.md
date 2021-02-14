@@ -17,10 +17,13 @@ If you're likely to install other packages (matplotlib, ipython, etc.) as you go
     
 # In-place build
 
-Build inplace, making sure we don't use `/usr/include` or other system default NumPy headers:
+Build inplace, making sure we don't use `/usr/include` or other system default NumPy headers, and that we do use the compilers from the `gfortran_linux-64` and `gxx_linux-64` packages:
 
     conda activate slycotdev # if not already activated
-    python setup.py build_ext --inplace -- -DNumPy_INCLUDE_DIR=$(python -q -c 'import numpy; print(numpy.get_include())'
+    python setup.py build_ext --inplace \
+         -- -DNumPy_INCLUDE_DIR=$(python -q -c 'import numpy; print(numpy.get_include())' \
+            -DCMAKE_Fortran_COMPILER=x86_64-conda_cos6-linux-gnu-gfortran
+            -DCMAKE_C_COMPILER=x86_64-conda_cos6-linux-gnu-gcc
 
 Install in your development environment:
 
