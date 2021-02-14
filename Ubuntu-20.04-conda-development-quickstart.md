@@ -36,3 +36,7 @@ Run the tests:
     pytest
 
 As of 2021-01-24, commit 68e5abc, this runs 109 tests, all of which pass.
+
+# Testing against python-control
+
+If you've installed Slycot in your development environment (see `conda develop .` above), you can use python-control to do more tests of Slycot.  Clone python-control, and in the python-control working tree run `pytest`.
