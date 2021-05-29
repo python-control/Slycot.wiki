@@ -1,5 +1,7 @@
 Very loosely based on the [SciPy development quickstart](http://scipy.github.io/devdocs/dev/contributor/quickstart_ubuntu.html#quickstart-ubuntu).
 
+Last tested 2021-05-29.
+
 # Conda
 
 Install [miniconda](https://docs.conda.io/en/latest/miniconda.html) 
