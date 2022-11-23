@@ -11,6 +11,7 @@ To upload a new version to PyPI, you need to use `twine`.  See [Python packaging
 
 Release notes are written in Markdown, and follow the template below.
 
+```
 # Highlights and important notes
 # New features
 # Fixes
@@ -22,3 +23,4 @@ Release notes are written in Markdown, and follow the template below.
 PRs merged: #
 Issues fixed: #
 Issues closed ("wont-fix"): #
+```
