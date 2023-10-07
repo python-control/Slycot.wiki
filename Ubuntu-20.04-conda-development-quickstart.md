@@ -1,5 +1,14 @@
 Loosely based on an older SciPy development quickstart for Ubuntu.
-Last tested 2022-07-17 with commit 5a6858f.
+
+Last tested 2023-10-07 with:
+
+  - python 3.11.5
+  - numpy 1.26.0
+  - slycot commit 9485d94
+
+This did *not* test against python-control, just Slycot's unit tests.
+
+Note [this bug](https://github.com/python-control/Slycot/issues/193) : be sure to uninstall `python3-numpy` from the system.
 
 # Conda
 
