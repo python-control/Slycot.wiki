@@ -1,12 +1,14 @@
 Loosely based on an older SciPy development quickstart for Ubuntu.
 
-Last tested 2023-10-07 with:
+Last tested 2023-10-14 with:
 
-  - python 3.11.5
+  - python 3.12.0
   - numpy 1.26.0
   - slycot commit 9485d94
 
-This did *not* test against python-control, just Slycot's unit tests.
+Also tested against python-control@a11d3be, with one failure that isn't obviously Slycot related:
+
+    control/tests/config_test.py::TestConfig::test_default_deprecation
 
 Note [this bug](https://github.com/python-control/Slycot/issues/193) : be sure to uninstall `python3-numpy` from the system.
 
@@ -15,6 +17,14 @@ Note [this bug](https://github.com/python-control/Slycot/issues/193) : be sure t
 Install [miniconda](https://docs.conda.io/en/latest/miniconda.html) 
 
 # Setup environment
+
+## Install `conda-build`
+
+Install the `conda-build` package in the base environment.  This is needed for running `conda develop` during testing of Slycot.
+
+    conda install -n base conda-build
+
+## Environment for building
 
 Create a conda environment `slycotdev` with the necessary build requirements.
 
@@ -39,8 +49,6 @@ Install in your development environment:
 Run the tests:
 
     pytest
-
-As of 2022-07-17, commit 5a6858f, this runs 109 tests, all of which pass.
 
 # Testing against python-control
 
